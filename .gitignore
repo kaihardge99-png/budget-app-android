@@ -1,0 +1,60 @@
+# Gradle files
+.gradle
+build/
+*.apk
+*.aar
+*.jar
+*.jmod
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle directories
+/.idea/
+.gradle
+build
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Android Studio
+.DS_Store
+local.properties
+*.iml
+.idea
+.idea/
+*.ipr
+*.iws
+*.iml
+*.swp
+*.swo
+*~
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Emulator logs
+logcat.log
+
+# Android NDK
+obj/
+
+# Generated files
+bin/
+gen/
+
+# Backups
+*.bak
+*~
+.#*
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Node dependencies (if using for backend)
+node_modules/
+npm-debug.log
+yarn-error.log
